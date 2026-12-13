@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- WinExe = a real Windows GUI program: no console window, and nothing is tied to the terminal that started it. -->
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>$(AppTfm)-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>   <!-- only for the tray icon and the colour picker -->
+    <RootNamespace>LyricsOverlay.App</RootNamespace>
+    <AssemblyName>SpotifyLyricsOverlay</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>3.0.0</Version>
+    <Product>Spotify Lyrics Overlay</Product>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- keep WPF and WinForms type names from clashing -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\LyricsOverlay.Core.csproj" />
+    <ProjectReference Include="..\Platform\LyricsOverlay.Platform.csproj" />
+  </ItemGroup>
+</Project>

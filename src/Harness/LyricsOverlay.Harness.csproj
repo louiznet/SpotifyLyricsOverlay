@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(AppTfm)-windows10.0.19041.0</TargetFramework>
+    <RootNamespace>LyricsOverlay.Harness</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\LyricsOverlay.Core.csproj" />
+    <ProjectReference Include="..\Platform\LyricsOverlay.Platform.csproj" />
+  </ItemGroup>
+</Project>

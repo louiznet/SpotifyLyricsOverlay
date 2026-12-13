@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(AppTfm)</TargetFramework>
+    <RootNamespace>LyricsOverlay.Core</RootNamespace>
+    <AssemblyName>LyricsOverlay.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

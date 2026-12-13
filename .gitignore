@@ -1,0 +1,30 @@
+
+# .NET build output
+bin/
+obj/
+.vs/
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Windows files
+Thumbs.db
+.DS_Store
+
+# Compiled release packages
+release/

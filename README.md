@@ -1,4 +1,4 @@
-# Spotify Live Lyrics Overlay, version 3(internally developed)
+# Spotify Live Lyrics Overlay, version 3
 
 A background Windows program that shows synced Spotify lyrics as plain text over your wallpaper.
 It starts with Windows, watches Spotify on its own, remembers where you put the lyrics and how they look,

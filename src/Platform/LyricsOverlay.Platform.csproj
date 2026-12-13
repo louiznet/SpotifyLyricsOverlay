@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(AppTfm)-windows10.0.19041.0</TargetFramework>
+    <RootNamespace>LyricsOverlay.Platform</RootNamespace>
+    <AssemblyName>LyricsOverlay.Platform</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\LyricsOverlay.Core.csproj" />
+  </ItemGroup>
+</Project>
